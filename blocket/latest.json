@@ -1,11 +1,11 @@
 {
  "meta": {
-  "hamtad": "2026-12-01T04:55:53+01:00",
+  "hamtad": "2026-12-01T07:15:01+01:00",
   "status": "ok",
   "tidsfonster_timmar": 76,
   "sokningar_fel": [],
-  "annonser_genomsokta": 213,
-  "kandidater": 19
+  "annonser_genomsokta": 212,
+  "kandidater": 20
  },
  "kandidater": [
   {
@@ -126,6 +126,30 @@
     "body": "kombi,sedan,touring",
     "tow": "dragkrok",
     "w": "vinterdäck"
+   }
+  },
+  {
+   "m": "530d",
+   "id": "27988322",
+   "h": "BMW 530d D xDrive M Sportpaket,farthållare,rattvärme,panorama",
+   "y": 2019,
+   "mil": 14292,
+   "pr": 324700,
+   "loc": "Umeå",
+   "lat": 63.85031,
+   "lon": 20.32071,
+   "over": false,
+   "url": "https://www.blocket.se/mobility/item/27988322",
+   "publicerad": "2026-12-01T05:01+00:00",
+   "d": {
+    "ms": "m sport",
+    "ht": "kupevärmare",
+    "pa": "panorama,glastak",
+    "ca": "",
+    "dr": "xdrive,fyrhjulsdrift",
+    "body": "kombi,sedan",
+    "tow": "dragkrok",
+    "w": ""
    }
   },
   {
