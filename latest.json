@@ -1,13 +1,13 @@
 {
  "meta": {
-  "hamtad": "2026-12-07T08:30:02+01:00",
+  "hamtad": "2026-12-07T09:20:01+01:00",
   "vecka": "2026-W50",
   "status": "ok",
   "sokord_ok": 60,
   "sokord_totalt": 60,
   "sokord_fel": [],
   "sokord_misstankta": [],
-  "antal_erbjudanden": 141,
+  "antal_erbjudanden": 139,
   "butiker": "ICA, Willys, Coop (alla format), inom 10 km från Sandviken"
  },
  "erbjudanden": [
@@ -536,7 +536,7 @@
    ]
   },
   {
-   "id": "ag24adUY-i3KfyVfjTcH2",
+   "id": "89yqYx_aHcZMHNk-y5TZa",
    "butik": "ICA Maxi Stormarknad",
    "rubrik": "RÖD SPETSPAPRIKA I PÅSE",
    "beskrivning": "ICA Stiftelsen. Spanien/Egypten/Marocko. 200 g. Klass 1. Jfr pris 75:00/kg.",
@@ -698,7 +698,7 @@
    ]
   },
   {
-   "id": "34iKWrRaGFsvqRFlS3WF2",
+   "id": "u_KeqBDdaI6BGrxX6TDfb",
    "butik": "ICA Supermarket",
    "rubrik": "Citroner",
    "beskrivning": "ICA. Spanien. 175-200 g. Klass 1. Jfr pris 25:00-28:57/kg.",
@@ -933,20 +933,7 @@
    "till": "2026-12-13",
    "kategori": "bevakning",
    "sokord": [
-    "smör"
-   ]
-  },
-  {
-   "id": "UUgEZpyFqa2rBn-1OruVt",
-   "butik": "ICA Supermarket",
-   "rubrik": "Smör",
-   "beskrivning": "Arla. 500 g. Gäller ej eko. Jfr pris 90:00/kg. Max 2 köp/hushåll.",
-   "pris": 45,
-   "ordinarie": null,
-   "fran": "2026-12-07",
-   "till": "2026-12-13",
-   "kategori": "bevakning",
-   "sokord": [
+    "smör",
     "ekologisk"
    ]
   },
@@ -1024,7 +1011,7 @@
    ]
   },
   {
-   "id": "pAdslwsHM1d6C_WxkEx91",
+   "id": "azGztXToQONEzOPbMVXrW",
    "butik": "ICA Supermarket",
    "rubrik": "Ädelost",
    "beskrivning": "Kvibille. 140 g. Jfr pris 160:71/kg.",
@@ -1878,20 +1865,6 @@
    ]
   },
   {
-   "id": "UPCNFFYQhaWnPIyghov8X",
-   "butik": "ICA Supermarket",
-   "rubrik": "Fryst laxfilé",
-   "beskrivning": "Pacific. 500 g. Jfr pris 140:00/kg. Max 1 köp/hushåll.",
-   "pris": 140,
-   "ordinarie": null,
-   "fran": "2026-12-07",
-   "till": "2026-12-13",
-   "kategori": "protein",
-   "sokord": [
-    "laxfilé"
-   ]
-  },
-  {
    "id": "fiTm3MUBaZRX16R1QDnYR",
    "butik": "ICA Supermarket",
    "rubrik": "Fryst laxfilé",
@@ -1902,6 +1875,7 @@
    "till": "2026-12-13",
    "kategori": "protein",
    "sokord": [
+    "laxfilé",
     "lax"
    ]
   },
