@@ -1,0 +1,2079 @@
+{
+ "meta": {
+  "hamtad": "2026-12-21T08:30:01+01:00",
+  "vecka": "2026-W52",
+  "status": "ok",
+  "sokord_ok": 60,
+  "sokord_totalt": 60,
+  "sokord_fel": [],
+  "sokord_misstankta": [],
+  "antal_erbjudanden": 143,
+  "butiker": "ICA, Willys, Coop (alla format), inom 10 km från Sandviken"
+ },
+ "erbjudanden": [
+  {
+   "id": "03L4ndhHorTzFxV9F5ebr",
+   "butik": "Coop",
+   "rubrik": "Bacon/Stekfläsk",
+   "beskrivning": "Tulip. Kyld. Välj mellan olika sorter. Gäller även ekologiskt och kalkonbacon. 100-150 g. Jfr-pris 93:33-140:-/kg.",
+   "pris": 28,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "bacon",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "Xoi-V2pTd21tRi0jvuqC7",
+   "butik": "Coop",
+   "rubrik": "Bakplåtspapper",
+   "beskrivning": "Änglamark. 18 ark. Jfr-pris 1:08/st.",
+   "pris": 39,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "änglamark"
+   ]
+  },
+  {
+   "id": "wWbH_BJYdaI1KVNM3MXwj",
+   "butik": "Coop",
+   "rubrik": "Clementiner",
+   "beskrivning": "Spanien/Marocko. Klass 1.",
+   "pris": 20,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "clementiner"
+   ]
+  },
+  {
+   "id": "pNhZk5Tn-MAPj9EDWAUwo",
+   "butik": "Coop",
+   "rubrik": "Dessertost",
+   "beskrivning": "Castello. Välj mellan olika sorter. 125-150 g. Jfr-pris 166-199:20/kg.",
+   "pris": 24.9,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "uhIvPICXkJl9dqyuJdPrN",
+   "butik": "Coop",
+   "rubrik": "Dessertost",
+   "beskrivning": "Galbani/President. Välj mellan olika sorter. 150-250 g. Jfr-pris 131:60-219:33/kg.",
+   "pris": 32.9,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "-_TAGSb_R1YMS54ogmmj0",
+   "butik": "Coop",
+   "rubrik": "Ekologisk alkoholfri glögg",
+   "beskrivning": "Änglamark. 750 ml. Jfr-pris 33:33/liter.",
+   "pris": 25,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "änglamark"
+   ]
+  },
+  {
+   "id": "eqblRKDLJo0x_iwtIdoS1",
+   "butik": "Coop",
+   "rubrik": "Ekologisk potatis",
+   "beskrivning": "Sverige/Änglamark. Klass 1. Välj mellan fast och mjölig. 1 kg.",
+   "pris": 19,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "änglamark",
+    "potatis"
+   ]
+  },
+  {
+   "id": "fM13dlX_0CEt5GLJ5xgTU",
+   "butik": "Coop",
+   "rubrik": "Ekologisk rödkål",
+   "beskrivning": "Änglamark. 550 g. Jfr-pris 41:82/kg.",
+   "pris": 23,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "änglamark"
+   ]
+  },
+  {
+   "id": "WUzFqJ5YHcXBHyvhx6NsW",
+   "butik": "Coop",
+   "rubrik": "Ekologiska havregryn",
+   "beskrivning": "Änglamark. Välj mellan olika sorter. 700-750 g. Jfr-pris 20-21:43/kg.",
+   "pris": 15,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "änglamark"
+   ]
+  },
+  {
+   "id": "w1kA4X1f-TnKPJT0nTsU8",
+   "butik": "Coop",
+   "rubrik": "Ekologiska russin",
+   "beskrivning": "Saltå Kvarn. 500 g. Jfr-pris 109:80/kg.",
+   "pris": 54.9,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "9Aruf9Gi_g45BgmkVwoje",
+   "butik": "Coop",
+   "rubrik": "Familjefavoriter",
+   "beskrivning": "Arla. Fetthalt 23-33%. Välj mellan olika sorter. Ca 375-1200 g.",
+   "pris": 79,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "3pzRuiEV738QYjhEcG9f3",
+   "butik": "Coop",
+   "rubrik": "Färskost",
+   "beskrivning": "Crème Bonjour. Välj mellan olika sorter. 100 g. Jfr-pris 125:-/kg.",
+   "pris": 25,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "wOPvWY7fMYP8AgHssr421",
+   "butik": "Coop",
+   "rubrik": "Julmust 12-pack",
+   "beskrivning": "Apotekarnes. Välj mellan original och sockerfri. 12x33 cl. Jfr-pris 12:37/liter. Pant tillkommer.",
+   "pris": 49,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "Mc2YInbFFpt5l4-XujzrW",
+   "butik": "Coop",
+   "rubrik": "Lagrad ost",
+   "beskrivning": "Sverige/Allerum. Lagrad 12 månader. Fetthalt 17-35%. Välj mellan olika sorter. 670-675 g. Jfr-pris 131:85-132:84/kg.",
+   "pris": 89,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "allerum"
+   ]
+  },
+  {
+   "id": "DU017th3u_jTzF1UDgmfz",
+   "butik": "Coop",
+   "rubrik": "Laktosfri mjölkdryck 1,5 liter",
+   "beskrivning": "Sverige/Arla/Norrmejerier/Skånemejerier/Valio. Välj mellan olika sorter. Gäller ej ekologisk. 1,5 liter. Jfr-pris 13:-/liter.",
+   "pris": 39,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "skånemejerier",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "cBo_8A9fA3OWywFS6-Sz0",
+   "butik": "Coop",
+   "rubrik": "Mjukost",
+   "beskrivning": "Kavli. Välj mellan olika sorter. 250 g. Jfr-pris 124:-/kg.",
+   "pris": 62,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "kavli"
+   ]
+  },
+  {
+   "id": "TQ4xV_K8wjX9nC1W18DMs",
+   "butik": "Coop",
+   "rubrik": "Ost familjefavoriter",
+   "beskrivning": "Arla. Fetthalt 23-33%. Välj mellan olika sorter. Ca 375-1200 g.",
+   "pris": 79,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "RcQh8f95S-ztXz4bSFBSR",
+   "butik": "Coop",
+   "rubrik": "Potatis",
+   "beskrivning": "Sverige. Klass 1. Fast. Gäller endast i butik 21/12 så långt lagret räcker.",
+   "pris": 5,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-21",
+   "kategori": "bevakning",
+   "sokord": [
+    "potatis"
+   ]
+  },
+  {
+   "id": "wcaicCJ4l5O0RKBzACheQ",
+   "butik": "Coop",
+   "rubrik": "Potatis i påse",
+   "beskrivning": "Sverige/Coop. Klass 1. Välj mellan fast och mjölig. 900 g. Jfr-pris 11:11/kg.",
+   "pris": 10,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "potatis"
+   ]
+  },
+  {
+   "id": "59yxxOgEZ5V7pOJh3_DJd",
+   "butik": "Coop",
+   "rubrik": "Röda äpplen",
+   "beskrivning": "Sverige. Klass 1. Välj mellan Aroma, Ingrid Marie, Piruette och Rubinola.",
+   "pris": 25,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "äpplen"
+   ]
+  },
+  {
+   "id": "racIFOef5qMvs_WriJo5X",
+   "butik": "Coop",
+   "rubrik": "Svenskt smör",
+   "beskrivning": "Sverige/Arla. Välj mellan osaltat, normalsaltat och extrasaltat. 500 g. Jfr-pris 90:-/kg.",
+   "pris": 45,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "smör"
+   ]
+  },
+  {
+   "id": "j8V79CpKsaTZrJt-ZxSLi",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "AHLGRENS BILAR, GOTT & BLANDAT",
+   "beskrivning": "Ahlgrens bilar, Malaco. 130-210 g. Flera olika sorter. Gäller ej Äkta Frukt. Jfr pris 55:56-89:74/kg.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "pDvQIt2vSoEwYydFLgayS",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "APELSINER I NÄT",
+   "beskrivning": "ICA. Spanien/Grekland. 1 kg. Klass 1. Jfr pris 15:00/kg.",
+   "pris": 15,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "apelsiner"
+   ]
+  },
+  {
+   "id": "XqkohB71N244zqgzlV_En",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "BABYPLOMMONTOMATER I ASK",
+   "beskrivning": "ICA. Spanien/Marocko. 500 g. Klass 1. Jfr pris 60:00/kg.",
+   "pris": 30,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "tomat"
+   ]
+  },
+  {
+   "id": "x0hb_5WYNG8l49oVTjxw4",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "CHIPS, RINGAR, OSTBÅGAR",
+   "beskrivning": "Estrella. 200-275 g. Flera olika sorter. Jfr pris 83:64-115:00/kg.",
+   "pris": 69,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "smör",
+    "paprika"
+   ]
+  },
+  {
+   "id": "K7K1PTPmCZzKq7rYnMZEN",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "DESSERTOST",
+   "beskrivning": "Castello. 150 g. Flera olika sorter. Jfr pris 150:00/kg.",
+   "pris": 45,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "unD1AjTcPLj9a_fho9ImN",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "EKOLOGISKA SALLATER I PÅSE",
+   "beskrivning": "ICA I love eco. 65 g. Jfr pris 223:08/kg.",
+   "pris": 29,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "sallad"
+   ]
+  },
+  {
+   "id": "ylbujOuRpgeZNVx8lPJWI",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "FAST POTATIS I PÅSE",
+   "beskrivning": "ICA. Sverige. 2 kg. Klass 1. Jfr pris 7:50/kg.",
+   "pris": 15,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "potatis"
+   ]
+  },
+  {
+   "id": "9naGGL7npNIkbMi8a0dcV",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "FÄRSKOST",
+   "beskrivning": "Philadelphia. 145-200 g. Flera olika sorter. Jfr pris 87:50-120:69/kg.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "paprika"
+   ]
+  },
+  {
+   "id": "tCuHhUxXymH6svV9DIjsD",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "GRANATÄPPLE",
+   "beskrivning": "Turkiet. 290-350 g. Klass 1. Jfr pris 31:43-37:93/kg.",
+   "pris": 22,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "ulHFISoFNhDMMEzY-1qXo",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "GRILLOUMI STOR",
+   "beskrivning": "Fontana. 750 g. Jfr pris 106:53/kg.",
+   "pris": 79.9,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "rUkQqu8vV7DfWkp9RzLb-",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "Grevé®, Präst®, Herrgård®, MORFARS",
+   "beskrivning": "Falbygdens. Ca 500-720 g. 28-31%. Vällagrad 9-18 mån. Jfr pris 119:00/kg.",
+   "pris": 119,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "I3HdDKpyUMzYUoMW7MwpQ",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "HASSELBACKSSKÄRARE",
+   "beskrivning": "Rosti. Snabbt och effektivt verktyg för att skära skarpa, regelbundna rillor i potatis och andra rotfrukter. Gör klassiska Hasselback potatisar eller experimentera med grönsaker som palsternacka eller tomat. Ord pris 279:-/st. 30dgr.pris 279:-/st.",
+   "pris": 199,
+   "ordinarie": 279,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "tomat",
+    "potatis"
+   ]
+  },
+  {
+   "id": "rW_6GphOP3RqcPs1zaZNV",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "JULMUST",
+   "beskrivning": "Nygårda. 12 x 33cl. Jfr pris 10:10/liter + pant.",
+   "pris": 80,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "y1dUxQVUIyP04A6IfJJq6",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "KAFFE HELA BÖNOR",
+   "beskrivning": "Zoegas. 450 g, 500 g. Flera olika sorter. Ej eko. Jfr pris 155:00-172:22/kg. Max 1 köp/hushåll.",
+   "pris": 155,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "ZuhTsMJbKTjLpKjvoMLlo",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "KAKI",
+   "beskrivning": "ICA. Spanien. 140-175 g. Klass 1. Jfr pris 42:86-53:57/kg",
+   "pris": 15,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "J72yI7zJTSHcibFNvRsIx",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "KOLSYRAT VATTEN",
+   "beskrivning": "Loka. 150 cl. Flera olika smaker. Jfr pris 6:44/liter + pant.",
+   "pris": 29,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "päron",
+    "apelsiner",
+    "citron"
+   ]
+  },
+  {
+   "id": "ZYkhWfikA1cC6z_o2U1AZ",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "KYLD SÅS, DRESSING",
+   "beskrivning": "Eriks såser. 170-255 ml. Flera olika sorter. Gäller ej Gravlaxsås. Jfr pris 68:63-102:94/liter.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "lime"
+   ]
+  },
+  {
+   "id": "fQMwE4Dbu1RQEajzuBGIu",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "LÄSK",
+   "beskrivning": "Coca-Cola, Fanta, Sprite. 2 liter. Flera olika sorter. Jfr pris 7:50/liter + pant.",
+   "pris": 45,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk",
+    "lime"
+   ]
+  },
+  {
+   "id": "qfdmK9QW7ohjFFTnvvUXe",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "MAJONNÄS",
+   "beskrivning": "Hellmanns. 400 g. Gäller ej Light. Jfr pris 58:75/kg. Max 1 köp/hushåll.",
+   "pris": 47,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "majonnäs",
+    "hellmann's"
+   ]
+  },
+  {
+   "id": "rfeHnz37EFUO9R5NswGI_",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "MILD YOGHURT NATURELL, VANILJ",
+   "beskrivning": "Arla Ko. 1 kg. Flera olika sorter. Gäller ej ekologisk, laktosfri, grekisk. Jfr pris 15:00/kg.",
+   "pris": 30,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "grekisk yoghurt",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "sLxUT9GDVevB0OuFI5Dne",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "MINI BABYBEL, CHEEZE DIPPERS, MINI CUBES",
+   "beskrivning": "Mini Babybel, Den skrattande kon. 120-125 g, 175 g. Jfr pris 128:57-187:50/kg. Max 1 köp/hushåll.",
+   "pris": 45,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "jYKwXH2JNt9O69h58VQJ_",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "Präst®, Herrgård®, Grevé®, SVECIA, DACKE",
+   "beskrivning": "Arla Ko. Ca 667-730 g. Mild & mager Präst-, Greve-, Herrgårdsost 17%, mild Greve-, Herrgårdsost 28 % och mellanlagrad Prästost 31%. Jfr pris 89:90/kg.",
+   "pris": 89.9,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "EKecxMY_wEZh04uBp-5lC",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "RÖDLÖK I NÄT",
+   "beskrivning": "ICA. Sverige. 1 kg. Klass 1. Jfr pris 13:00/kg.",
+   "pris": 13,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "lök"
+   ]
+  },
+  {
+   "id": "9KQcE3WzTtH8UXxhshhuo",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "SMÅCITRUS I NÄT",
+   "beskrivning": "ICA. Spanien/Grekland. 1 kg. Klass 1. Jfr pris 20:00/kg.",
+   "pris": 20,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "38BSrMr2tzplhQq4LV1Uq",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "SMÖR",
+   "beskrivning": "Arla. 500 g. Gäller ej eko. Jfr pris 80:00/kg.",
+   "pris": 40,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "smör",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "mR4jzkjOjX6Aes3Nt9U_V",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "TOFU NATURELL",
+   "beskrivning": "MAXI KLIPP! ICA Gott Liv. 230 g. Jfr pris 65:22/kg.",
+   "pris": 30,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "0Ofuu6-EQ-dHPZdi99yxP",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "TONIC",
+   "beskrivning": "Fever tree. 50 cl. Jfr pris 39:33/liter.",
+   "pris": 59,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "Lx5KWz51Yb-bwsqLesWjo",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "VISPGRÄDDE",
+   "beskrivning": "Arla. 5 dl. Gäller 36-40%. Gäller ej eko. Jfr pris 50:00/liter. Max 1 köp/hushåll.",
+   "pris": 50,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "skånemejerier",
+    "ekologisk",
+    "grädde",
+    "vispgrädde"
+   ]
+  },
+  {
+   "id": "hlFBUAVNVsDyjD5OG1VQL",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "ÄPPLEN JAZZ",
+   "beskrivning": "ICA. Italien/Frankrike. Klass 1. Jfr pris 30:00/kg.",
+   "pris": 30,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "äpplen"
+   ]
+  },
+  {
+   "id": "M5ik62EEFvxLtlNc4C6SZ",
+   "butik": "ICA Supermarket",
+   "rubrik": "Alkoholfri öl",
+   "beskrivning": "Heineken, Mariestads, Melleruds. 33 cl. Jfr pris 30:30/liter. Max 1 köp/hushåll.",
+   "pris": 30,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "jr0IbdCn2VnM3L5i70TFA",
+   "butik": "ICA Supermarket",
+   "rubrik": "Alkoholfri öl",
+   "beskrivning": "Heineken, Mariestads, Melleruds. 33 cl. Jfr pris 25:97/liter. Max 1 köp/hushåll.",
+   "pris": 60,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "2Tf9S9ua5qqNIOjco-QK1",
+   "butik": "ICA Supermarket",
+   "rubrik": "Chips, Ringar och Bågar",
+   "beskrivning": "Estrella. 200 - 275 g. Flera olika sorter. Jfr pris 81:82-112:50/kg.",
+   "pris": 45,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "smör",
+    "gräddfil",
+    "paprika",
+    "lök"
+   ]
+  },
+  {
+   "id": "GoNG_IGoVTF7Ql7a7zXVo",
+   "butik": "ICA Supermarket",
+   "rubrik": "Chokladkaka",
+   "beskrivning": "Marabou. 90-100 g. Jfr pris 150:00-166:67/kg.",
+   "pris": 30,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "YothUJjpo09bOAyj-hFIa",
+   "butik": "ICA Supermarket",
+   "rubrik": "Dessertost",
+   "beskrivning": "Castello. 150 g. Jfr pris 166:67/kg.",
+   "pris": 50,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "_EzQ3058rBE5jYPkt_dum",
+   "butik": "ICA Supermarket",
+   "rubrik": "Fast potatis i påse",
+   "beskrivning": "ICA. Sverige. 2 kg. Klass 1. Jfr pris 7:50/kg.",
+   "pris": 15,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "potatis"
+   ]
+  },
+  {
+   "id": "EPEtwjdrQr__kSaMiAEAF",
+   "butik": "ICA Supermarket",
+   "rubrik": "Frysta grönsaker",
+   "beskrivning": "Apetit. 500-600 g. Jfr pris 31:67-38:00/kg.",
+   "pris": 38,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "paprika",
+    "morötter"
+   ]
+  },
+  {
+   "id": "qBvDhTn8UKh8-UuKeVd9A",
+   "butik": "ICA Supermarket",
+   "rubrik": "Frysta jordgubbstärningar",
+   "beskrivning": "ICA. 250 g. Fryst. Flera olika sorter. Jfr pris 70:00/kg.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "f0MtG5TS7f_4fL4QwS7Fm",
+   "butik": "ICA Supermarket",
+   "rubrik": "Färskost",
+   "beskrivning": "Philadelphia. 145-200 g. Flera olika sorter. Jfr pris 87:50-120:69/kg.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "tomat",
+    "paprika"
+   ]
+  },
+  {
+   "id": "SCc2aZNi-jelKa-dVBez4",
+   "butik": "ICA Supermarket",
+   "rubrik": "Gräddfil",
+   "beskrivning": "Arla Ko. 3 dl. 10-12%. Gäller även ekologisk och laktosfri. Jfr pris 36:67/liter.",
+   "pris": 22,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "gräddfil"
+   ]
+  },
+  {
+   "id": "xQHl2jL0lJz5E9v2u4G5E",
+   "butik": "ICA Supermarket",
+   "rubrik": "Gurka, Rödbetor",
+   "beskrivning": "Felix. 710-715 g. Gäller Smörgåsgurka, Rödbetor skivad, Hela rödbetor, Gammaldags Rödbetor. Jfr pris 49:02-55:56/kg utan spad.",
+   "pris": 50,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "gurka"
+   ]
+  },
+  {
+   "id": "OeifDwzBM-tTBEEd4jziV",
+   "butik": "ICA Supermarket",
+   "rubrik": "Jordgubbar i ask",
+   "beskrivning": "Spanien/Marocko/Egypten. 250 g. Klass 1. Jfr pris 160:00/kg.",
+   "pris": 40,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "oKWBs6RrJinFdBizWuccN",
+   "butik": "ICA Supermarket",
+   "rubrik": "Julmust",
+   "beskrivning": "Nygårda. 12x33 cl. Jfr pris 11:99/liter + pant.",
+   "pris": 95,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "XNnIa6dSu4ETKfJ1gsJWT",
+   "butik": "ICA Supermarket",
+   "rubrik": "Kolsyrat vatten",
+   "beskrivning": "Loka. 1,5 liter. Flera olika sorter. Jfr pris 6:44/liter + pant.",
+   "pris": 29,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "päron",
+    "apelsiner",
+    "citron"
+   ]
+  },
+  {
+   "id": "CcwJ49H53l3-dRw7t0LYR",
+   "butik": "ICA Supermarket",
+   "rubrik": "Läsk",
+   "beskrivning": "Coca-Cola, Fanta, Sprite. 1,5 liter. Flera olika sorter. Jfr pris 10:00/liter + pant.",
+   "pris": 45,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk",
+    "lime"
+   ]
+  },
+  {
+   "id": "ERcFRX38HLqhuAjN9Pt6B",
+   "butik": "ICA Supermarket",
+   "rubrik": "Majonnäs i tub",
+   "beskrivning": "Kavli. 275 g. Gäller ej lättmajonnäs. Jfr pris 58:18/kg. Max 1 köp/hushåll.",
+   "pris": 32,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "majonnäs",
+    "kavli"
+   ]
+  },
+  {
+   "id": "D_R_NKJGPu8DtxkFG_-Q7",
+   "butik": "ICA Supermarket",
+   "rubrik": "Plommontomater i ask",
+   "beskrivning": "ICA. Spanien. 500 g. Klass 1. Jfr pris 40:00/kg.",
+   "pris": 20,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "tomat"
+   ]
+  },
+  {
+   "id": "UEi9_aFKoVNTcUnbOBs2T",
+   "butik": "ICA Supermarket",
+   "rubrik": "Päron Migo 6-pack",
+   "beskrivning": "ICA. Nederländerna/Belgien. 900 g. Klass 1. Jfr pris 27:78/kg.",
+   "pris": 25,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "päron"
+   ]
+  },
+  {
+   "id": "mHpycpUVYOhwfQ7KJoY6O",
+   "butik": "ICA Supermarket",
+   "rubrik": "Smaksatt yoghurt vanilj",
+   "beskrivning": "Valio. 1000 g. Flera olika smaker. Gäller ej YO, laktosfritt eller 0% fett. Jfr pris 19:00/kg.",
+   "pris": 19,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "päron",
+    "bananer",
+    "feta"
+   ]
+  },
+  {
+   "id": "5p4C7nWqj5KnEBauQjbIF",
+   "butik": "ICA Supermarket",
+   "rubrik": "Småcitrus i nät",
+   "beskrivning": "ICA. Spanien/Grekland. 1 kg. Klass 1. Jfr pris 20:00/kg.",
+   "pris": 20,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "clementiner"
+   ]
+  },
+  {
+   "id": "5GhFBBNRMWkyqonOZYCMD",
+   "butik": "ICA Supermarket",
+   "rubrik": "Smör",
+   "beskrivning": "Arla. 500 g. Gäller ej eko. Jfr pris 80:00/kg.",
+   "pris": 40,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "smör",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "lCm8Q4gHKdGId1A4dPEvq",
+   "butik": "ICA Supermarket",
+   "rubrik": "Såser",
+   "beskrivning": "Eriks. 170-230 ml. Bägare. Jfr pris 76:09-102:94/liter.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "majonnäs",
+    "lime"
+   ]
+  },
+  {
+   "id": "uMwW3lxMg-aHtkQhMT7F5",
+   "butik": "ICA Supermarket",
+   "rubrik": "Tonic Water",
+   "beskrivning": "Britvic. 200 ml. Jfr pris 58:33/liter. Max 1 köp/hushåll.",
+   "pris": 35,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "XGMKZppZ1Ow-pgGn0TZC8",
+   "butik": "ICA Supermarket",
+   "rubrik": "Tonic Water",
+   "beskrivning": "Britvic. 200 ml. Jfr pris 45:83/liter. Max 1 köp/hushåll.",
+   "pris": 55,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "uR3xUJsFps_NiYwdaResm",
+   "butik": "ICA Supermarket",
+   "rubrik": "Vispgrädde",
+   "beskrivning": "Arla. 5 dl. Gäller 36-40%. Gäller ej eko. Jfr pris 50:00/liter. Max 1 köp/hushåll.",
+   "pris": 50,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "skånemejerier",
+    "ekologisk",
+    "grädde",
+    "vispgrädde"
+   ]
+  },
+  {
+   "id": "IInD1czfmQhiUUwVhfk1T",
+   "butik": "ICA Supermarket",
+   "rubrik": "Vällagrad ost",
+   "beskrivning": "Falbygdens. Ca 510-720 g. Grevé®, Herrgård®, Präst®, Morfars 9-18 mån Fetthalt 28-31%. Jfr pris 120:00/kg.",
+   "pris": 120,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "oXV__s4p1664L5vB3UHmP",
+   "butik": "ICA Supermarket",
+   "rubrik": "Äpplen Royal Gala i påse",
+   "beskrivning": "ICA. Italien. 1,5 kg. Klass 1. Jfr pris 16:67/kg.",
+   "pris": 25,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "äpplen"
+   ]
+  },
+  {
+   "id": "zOrEIbqZsbgPhbNEV9H4b",
+   "butik": "Willys",
+   "rubrik": "ALKOHOLFRI ÖL",
+   "beskrivning": "CARLSBERG • 33cl • Jämförpris 27:67 kr/l Lägsta 30-dgrspris 10:50 kr",
+   "pris": 219,
+   "ordinarie": 252,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "XBkjtLtvADLPmoADbjljV",
+   "butik": "Willys",
+   "rubrik": "APELSINER",
+   "beskrivning": "SPANIEN • EGYPTEN GREKLAND • Klass 1 Jämförpris 14:90 kr/kg Max 3 kg/hushåll",
+   "pris": 14.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "apelsiner"
+   ]
+  },
+  {
+   "id": "6sJW6dAsqZEu0P_sjug3-",
+   "butik": "Willys",
+   "rubrik": "BAKPULVER",
+   "beskrivning": "GARANT • GARANT EKO • 120-225g Olika sorter • Gäller även ekologisk Jämförpris 52:89-99:17 kr/kg Lägsta 30-dgrspris 13:90-14:90 kr",
+   "pris": 11.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "e5KVMfIW0p87vknG1lRb_",
+   "butik": "Willys",
+   "rubrik": "BAVARIA BLU",
+   "beskrivning": "TILLFÄLLIGT PARTI! BERGADER • 350g Jämförpris 114:00 kr/kg",
+   "pris": 39.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "cbgHK-g8HKTjdUdGLA3YS",
+   "butik": "Willys",
+   "rubrik": "BREGOTT",
+   "beskrivning": "BREGOTT • 350-500g • Olika sorter • Gäller ej laktosfritt samt ekologiskt Jämförpris 75:80-108:29 kr/kg • Max 3 köp/hushåll Lägsta 30-dgrspris 47:90-49:90 kr SPARA 10:00-12:00",
+   "pris": 37.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "smör",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "bizE15a8K0UE5zohaMt_i",
+   "butik": "Willys",
+   "rubrik": "BRIE",
+   "beskrivning": "För dig med WillysPlus KOLIBRIE • 500g • Tillfälligt parti Jämförpris 99:80 kr/kg Max 3 köp/hushåll",
+   "pris": 49.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "OShqe6s1yprun9819qmia",
+   "butik": "Willys",
+   "rubrik": "CITRONER",
+   "beskrivning": "SPANIEN • EGYPTEN • Klass 1 • Jämförpris 22:20 kr/kg • Max 5 köp/hushåll",
+   "pris": 10,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "citron"
+   ]
+  },
+  {
+   "id": "-XUHybZIGCtOjqmx4VgDA",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISK BLANDFÄRS",
+   "beskrivning": "GARANT EKO • Sverige • 500g • 21% Jämförpris 119:80 kr/kg • Max 3 köp/hushåll",
+   "pris": 59.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "blandfärs"
+   ]
+  },
+  {
+   "id": "kSZJnOdXlaY_Gonis8fX8",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISK BREGOTT, LAKTOSFRITT BREGOTT",
+   "beskrivning": "BREGOTT • 500g • Normalsaltat Jämförpris 95:60 kr/kg Lägsta 30-dgrspris 47:90 kr Grönt eko-alternativ till rött pris!",
+   "pris": 47.8,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "smör",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "dvmVexZT4c5zzdY4iYLq1",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISK JUICE",
+   "beskrivning": "GARANT EKO • 250ml • Olika sorter Jämförpris 64:00 kr/l Lägsta 30-dgrspris 18:83-19:90 kr",
+   "pris": 32,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "WOEUkLmDcHV9njbMTnct1",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKA BULJONGTÄRNINGAR 6-PACK",
+   "beskrivning": "GARANT EKO • 6p/3l • Olika sorter Jämförpris 3:00 kr/l Lägsta 30-dgrspris 10:90 kr",
+   "pris": 18,
+   "ordinarie": 21.8,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "vxcy7f7gKTtmO1ddRaQ8O",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKA KIKÄRTOR",
+   "beskrivning": "GARANT EKO • 380/230g • Naturella Jämförpris 43:48 kr/kg Lägsta 30-dgrspris 11:90 kr",
+   "pris": 20,
+   "ordinarie": 23.8,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "dT6LP687gsLK7V-cLnlUJ",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKA KÖTTBULLAR",
+   "beskrivning": "GARANT EKO • 300g • Jämförpris 109:67 kr/kg",
+   "pris": 32.9,
+   "ordinarie": 37.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "BLFUuXiFE7dR381BZppGE",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKA RÖDBETOR 500G",
+   "beskrivning": "GARANT • SVERIGE • Förkokta • Klass 1 Jämförpris 19:80 kr/kg • Max 3 köp/hushåll",
+   "pris": 9.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "98R38g-nxFZO0MmoGoAde",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKT JORDNÖTSSMÖR",
+   "beskrivning": "GARANT EKO • 350g • Olika sorter • Jämförpris 79:71 kr/kg Max 5 köp/hushåll • Lägsta 30-dgrspris 35:90 kr",
+   "pris": 27.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "KMLKoJVndFLxV4Aysc6C7",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKT RIS",
+   "beskrivning": "GARANT EKO • 500g • Olika sorter • Jämförpris 44:00 kr/kg • Lägsta 30-dgrspris 24:90 kr",
+   "pris": 44,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "CVIWPCQaNbE4rAdYYZIVq",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKT SNABBKAFFE",
+   "beskrivning": "GARANT EKO • 150g • Olika sorter Jämförpris 446:00 kr/kg Lägsta 30-dgrspris 74:90 kr",
+   "pris": 66.9,
+   "ordinarie": 74.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "njFIY2a6i8F4i7Vox9Cct",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKT STRÖBRÖD",
+   "beskrivning": "GARANT EKO • 400g • Jämförpris 42:25 kr/kg Lägsta 30-dgrspris 18:83 kr",
+   "pris": 16.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "4zWEZqpSuxCp0882utH1T",
+   "butik": "Willys",
+   "rubrik": "EKOLOGISKT VETEMJÖL",
+   "beskrivning": "GARANT EKO • 2kg • Jämförpris 9:95 kr/kg Lägsta 30-dgrspris 22:90 kr",
+   "pris": 19.9,
+   "ordinarie": 22.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "zi9NfdOT5GcvYl-eEv7Y5",
+   "butik": "Willys",
+   "rubrik": "ENERGIDRYCK",
+   "beskrivning": "MONSTER ENERGY • 50cl • Olika sorter • Jämförpris 26:00 kr/l +pant • Lägsta 30-dgrspris 15:50 kr",
+   "pris": 26,
+   "ordinarie": 31,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "energidryck"
+   ]
+  },
+  {
+   "id": "cKe7CTg8xQt_bzVviTpd7",
+   "butik": "Willys",
+   "rubrik": "FAST, MJÖLIG POTATIS 2KG",
+   "beskrivning": "För dig med WillysPlus SPARA 8:00 GARANT • SVERIGE • Klass 1 • Jämförpris 9:95 kr/kg Max 3 köp/hushåll",
+   "pris": 19.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "potatis"
+   ]
+  },
+  {
+   "id": "psE13mQKUArzqVo4cgg-h",
+   "butik": "Willys",
+   "rubrik": "FIKON",
+   "beskrivning": "BRASILIEN • Klass 1 • Jämförpris 66:60 kr/kg Max 3 köp/hushåll",
+   "pris": 10,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "kXzBz3bTmxr-Qgwbr0hDA",
+   "butik": "Willys",
+   "rubrik": "FÄRSKOST",
+   "beskrivning": "BOURSIN • 150g • Garlic & Herbs Jämförpris 199:33 kr/kg Lägsta 30-dgrspris 36:90 kr",
+   "pris": 29.9,
+   "ordinarie": 36.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "hS2_pMuAnAJn_m8XkUFA6",
+   "butik": "Willys",
+   "rubrik": "GETOST",
+   "beskrivning": "SOIGNON • 125-150g • Olika sorter Jämförpris 133:33-160:00 kr/kg Lägsta 30-dgrspris 26:90-29:90 kr",
+   "pris": 40,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost",
+    "fetaost"
+   ]
+  },
+  {
+   "id": "VGwZwdNxJQVE3_jm0oumT",
+   "butik": "Willys",
+   "rubrik": "GRANATÄPPLE",
+   "beskrivning": "EGYPTEN • TURKIET • Klass 1 • Jämförpris 34:26 kr/kg • Max 3 köp/hushåll",
+   "pris": 9.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt"
+   ]
+  },
+  {
+   "id": "_VoYrAFFGNa0ShBiY40CY",
+   "butik": "Willys",
+   "rubrik": "GRUYERE",
+   "beskrivning": "WERNERSSONS • 150g • Classic Jämförpris 366:00 kr/kg Lägsta 30-dgrspris 64:90 kr",
+   "pris": 54.9,
+   "ordinarie": 64.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "Z6ThoRuLyNuMl2Dfq3jpQ",
+   "butik": "Willys",
+   "rubrik": "HÖGREVSFÄRS",
+   "beskrivning": "GARANT • Sverige • 500g • 13% • Gäller ej ekologisk Jämförpris 179:80 kr/kg • Max 3 köp/hushåll",
+   "pris": 89.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk",
+    "nötfärs"
+   ]
+  },
+  {
+   "id": "wezpu2OYSNvHX-5sIC82a",
+   "butik": "Willys",
+   "rubrik": "JULMUST 12-PACK",
+   "beskrivning": "NYGÅRDA • 12p/33cl • Olika sorter Jämförpris 11:06 kr/l +pant Lägsta 30-dgrspris 51:90 kr",
+   "pris": 43.8,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "3_zozZLzPcrI8xFiaJTWr",
+   "butik": "Willys",
+   "rubrik": "KAFFE",
+   "beskrivning": "ARVID NORDQUIST • ZOÉGAS • 450g • 500g Olika sorter • Gäller ej ekologiskt samt hela bönor Jämförpris 119:80-133:11 kr/kg • Max 2 köp/hushåll Lägsta 30-dgrspris 76:90-81:90kr",
+   "pris": 59.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "rGbYRFAuzdZlUSNUrWyt2",
+   "butik": "Willys",
+   "rubrik": "KAFFE",
+   "beskrivning": "GEVALIA • 450g • Olika sorter • Gäller ej ekologiskt, koffeinfritt samt hela bönor Jämförpris 110:89 kr/kg • Max 2 köp/hushåll Lägsta 30-dgrspris 71:50kr",
+   "pris": 49.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "y9fxQ9Fq8NlnnczVqEFqr",
+   "butik": "Willys",
+   "rubrik": "KAPRIS",
+   "beskrivning": "ZETA • 100/50g Jämförpris 298:00 kr/kg TILLFÄLLIGT PARTI!",
+   "pris": 14.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "zeta"
+   ]
+  },
+  {
+   "id": "-OKlAslRy83FY--2AoCxG",
+   "butik": "Willys",
+   "rubrik": "LÄSK",
+   "beskrivning": "PEPSI • 50cl • Jämförpris 19:08 kr/l +pant • Lägsta 30-dgrspris 12:50 kr",
+   "pris": 229,
+   "ordinarie": 300,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "SfYTXcfEX50m3sHqE68Gi",
+   "butik": "Willys",
+   "rubrik": "MAJONNÄS",
+   "beskrivning": "GARANT • 500g • Gäller ej vegansk • Jämförpris 39:80 kr/kg Lägsta 30-dgrspris 23:56 kr",
+   "pris": 19.9,
+   "ordinarie": 23.56,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "majonnäs"
+   ]
+  },
+  {
+   "id": "e5eG_Kbus6Gdq7uCLsOfS",
+   "butik": "Willys",
+   "rubrik": "OSTBRICKA",
+   "beskrivning": "HAUTE FROMAGER • 210g 4-sorter • Jämförpris 356:67 kr/kg",
+   "pris": 74.9,
+   "ordinarie": 99.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "XksUWYFr8O9SxoAozNoiA",
+   "butik": "Willys",
+   "rubrik": "PEPSI MAX, JULMUST",
+   "beskrivning": "PEPSI • APOTEKARNES • 20p/33cl Olika sorter Jämförpris 15:00 kr/l +pant Lägsta 30-dgrspris 112:00-129:00 kr",
+   "pris": 99,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "läsk"
+   ]
+  },
+  {
+   "id": "CfJKtl2anSiYNaCXcIx2D",
+   "butik": "Willys",
+   "rubrik": "SKIVAT BACON 3-PACK",
+   "beskrivning": "SCAN • 420g • Jämförpris 80:71 kr/kg Lägsta 30-dgrspris 34:90 kr",
+   "pris": 33.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "bacon"
+   ]
+  },
+  {
+   "id": "H5K2gcF05J5Jvvfilm-Fp",
+   "butik": "Willys",
+   "rubrik": "SKIVAT SMÖRGÅSPÅLÄGG",
+   "beskrivning": "GARANT • 80-120g • Olika sorter Gäller ej ekologiskt, saltrulle, rostbiff samt prosciutto • Jämförpris 125:00-187:50 kr/kg Lägsta 30-dgrspris 18:90 kr",
+   "pris": 30,
+   "ordinarie": 37.8,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "K2gPY5n_g3jM_Z89Wjngl",
+   "butik": "Willys",
+   "rubrik": "SNABBPASTA",
+   "beskrivning": "KUNGSÖRNEN • 500g • Olika sorter Jämförpris 26:00 kr/kg Lägsta 30-dgrspris 16:90 kr",
+   "pris": 26,
+   "ordinarie": 33.8,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "pasta"
+   ]
+  },
+  {
+   "id": "iRY0vuzkMxglbrIXpYDX2",
+   "butik": "Willys",
+   "rubrik": "SVENSKA ÄPPLEN",
+   "beskrivning": "SVERIGE • Klass 1 • Jämförpris 19:90 kr/kg • Max 5 kg/hushåll",
+   "pris": 19.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "frukt",
+    "äpplen"
+   ]
+  },
+  {
+   "id": "yljiXd7_mQtMTKR844qp8",
+   "butik": "Willys",
+   "rubrik": "TACOSÅS",
+   "beskrivning": "GARANT • 230g • Olika sorter Gäller ej ekologisk • Jämförpris 46:39 kr/kg Lägsta 30-dgrspris 11:90 kr",
+   "pris": 32,
+   "ordinarie": 35.7,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "Vlc4zoCZ7gLRlPMiKciLh",
+   "butik": "Willys",
+   "rubrik": "TEPÅSAR 20-PACK",
+   "beskrivning": "CLIPPER • 20p • Olika sorter Jämförpris 1:23 kr/st Lägsta 30-dgrspris 28:29 kr",
+   "pris": 49,
+   "ordinarie": 56.58,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "fjvA1QXPBkoA5q_eSYSfa",
+   "butik": "Willys",
+   "rubrik": "TOMATKETCHUP, MAYONNAISE",
+   "beskrivning": "HEINZ • 460g-1kg • Olika sorter • Jämförpris 61:25 kr/l • 24:50-53:26 kr/kg • Max 5 köp/hushåll Lägsta 30-dgrspris 28:29-32:90 kr SPARA 7:58-16:80",
+   "pris": 49,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "majonnäs"
+   ]
+  },
+  {
+   "id": "c5JYr5MQ2YWh3JHLKU_rk",
+   "butik": "Willys",
+   "rubrik": "TURKISK YOGHURT",
+   "beskrivning": "SALAKIS • 1kg • Olika sorter Jämförpris 26:90 kr/kg Lägsta 30-dgrspris 29:90-36:90 kr SPARA 3:00-10:00",
+   "pris": 26.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "turkisk yoghurt"
+   ]
+  },
+  {
+   "id": "L2HvMEggEpuZGS4kU1Rfo",
+   "butik": "Willys",
+   "rubrik": "UGNSBAKAD LEVERPASTEJ",
+   "beskrivning": "GARANT • 200g • Gäller ej original samt gurka • Jämförpris 55:00 kr/kg Lägsta 30-dgrspris 12:90 kr SPARA 3:80",
+   "pris": 22,
+   "ordinarie": 25.8,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "gurka"
+   ]
+  },
+  {
+   "id": "zG3a15mVHVoo1m2KQZd15",
+   "butik": "Willys",
+   "rubrik": "VANILLINSOCKER",
+   "beskrivning": "GARANT • 140g • Gäller ej ekologisk Jämförpris 56:43 kr/kg Lägsta 30-dgrspris 9:50 kr",
+   "pris": 7.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "wYUtlhU-4HVwNuCMf2hzw",
+   "butik": "Willys",
+   "rubrik": "VETEMJÖL",
+   "beskrivning": "GARANT • 2kg • Gäller ej ekologiskt samt special Jämförpris 6:95 kr/kg • Lägsta 30-dgrspris 15:90 kr",
+   "pris": 13.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "jYCHYM-ITErXgBJ83wclC",
+   "butik": "Willys",
+   "rubrik": "ÄDEL",
+   "beskrivning": "KVIBILLE • 140g • Olika sorter Jämförpris 171:43 kr/kg Lägsta 30-dgrspris 27:90 kr",
+   "pris": 48,
+   "ordinarie": 55.8,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "bevakning",
+   "sokord": [
+    "ost"
+   ]
+  },
+  {
+   "id": "MGlR8x1LT2scDADu890pP",
+   "butik": "Coop",
+   "rubrik": "Blandfärs",
+   "beskrivning": "MAX 2 ST/HUSHÅLL. Sverige/Scan. Kyld. Fetthalt 20%. Nöt/fläsk 50/50. 800 g. Jfr-pris 99:88/kg.",
+   "pris": 79.9,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "blandfärs"
+   ]
+  },
+  {
+   "id": "hR0ZrzzFWfdke77-KIKzH",
+   "butik": "Coop",
+   "rubrik": "Färsk strimlad kycklingfilé",
+   "beskrivning": "Sverige/Guldfågeln. Kyld. Välj mellan naturell och marinerad. 600 g. Jfr-pris 131:67/kg.",
+   "pris": 79,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "kycklingfilé",
+    "kyckling"
+   ]
+  },
+  {
+   "id": "wbQQgmsAAimotUf6ozweR",
+   "butik": "Coop",
+   "rubrik": "Kycklingdetaljer",
+   "beskrivning": "Sverige/Guldfågeln. Frysta. Välj mellan olika sorter. Gäller ej grillade kycklingspett. 350-500 g. Jfr-pris 69-98:57/kg.",
+   "pris": 69,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "kyckling"
+   ]
+  },
+  {
+   "id": "hDJKHIrmh5P-5d9NaqnWO",
+   "butik": "Coop",
+   "rubrik": "Lax i skivor",
+   "beskrivning": "Coop. Kyld. Välj mellan kallrökt och gravad. 150 g. Jfr-pris 230:-/kg. Latin: Salmo salar.",
+   "pris": 69,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "lax"
+   ]
+  },
+  {
+   "id": "wR4qxdlneJQLy8Wekxmdp",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "BENFRI KOTLETT I BIT",
+   "beskrivning": "ICA. Ursprung Sverige. Ca 800 g. Jfr pris 85:00/kg.",
+   "pris": 85,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "fläskkarré"
+   ]
+  },
+  {
+   "id": "6kPqwXa8IYul_GjWolEAi",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "BRULÉEBRÄNNARE",
+   "beskrivning": "Tina Satake. Suverän när din brûlée ska brännas av, men är precis lika bra när du ska halstra lax eller karamellisera ytan på en fin entrecôte. Ord pris 299:-/st. 30dgr.pris 299:-/st.",
+   "pris": 199,
+   "ordinarie": 299,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "lax"
+   ]
+  },
+  {
+   "id": "bySN8w0IJm5cinBx9si6U",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "FRYST KYCKLINGLÅRFILÉ, -INNERFILÉ",
+   "beskrivning": "Kronfågel. Ursprung Sverige. 700 g. Jfr pris 71:43/kg. Max 1 köp/hushåll.",
+   "pris": 100,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "kyckling"
+   ]
+  },
+  {
+   "id": "GD-0UX0_ktKVhNO3Ty6Ch",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "GRAVAD, KALLRÖKT, NAJAD LAX",
+   "beskrivning": "ICA. 150 g. Jfr pris 250:00/kg. Max 1 köp/hushåll.",
+   "pris": 75,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "lax"
+   ]
+  },
+  {
+   "id": "4xyAdhZsJ4Y4aJEGBuars",
+   "butik": "ICA Maxi Stormarknad",
+   "rubrik": "STORA RÄKOR I LAKE",
+   "beskrivning": "ICA. 170 g. Jfr pris 202:94/kg utan spad.",
+   "pris": 69,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "räkor"
+   ]
+  },
+  {
+   "id": "mixgcp3OE9jaLFpk3yCqU",
+   "butik": "ICA Supermarket",
+   "rubrik": "Gravad, kallrökt, najad lax",
+   "beskrivning": "ICA. 150 g. Jfr pris 250:00/kg. Max 1 köp/hushåll.",
+   "pris": 75,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "lax"
+   ]
+  },
+  {
+   "id": "7cmnntOrX9MoJ68cGfa5B",
+   "butik": "ICA Supermarket",
+   "rubrik": "Laxsida",
+   "beskrivning": "Pacific. Ursprung Norge. ca 1200 g. Kyld. Jfr pris 129:00/kg. Max 2 köp/hushåll.",
+   "pris": 129,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "laxfilé",
+    "lax"
+   ]
+  },
+  {
+   "id": "XJSAlZp2e1HeuKxP4tPud",
+   "butik": "ICA Supermarket",
+   "rubrik": "Stora räkor i lake",
+   "beskrivning": "ICA. 170 g. Jfr pris 202:94/kg utan spad.",
+   "pris": 69,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "protein",
+   "sokord": [
+    "räkor"
+   ]
+  },
+  {
+   "id": "V2HidCJpdSWSvy89Q3EP8",
+   "butik": "Willys",
+   "rubrik": "KARRÉSPJÄLL",
+   "beskrivning": "GARANT • Sverige • Ca 1kg • Jämförpris 69:90 kr/kg Max 3 förp/hushåll",
+   "pris": 69.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "fläskkarré"
+   ]
+  },
+  {
+   "id": "LZnC9Py4dxiBS9mMgQTal",
+   "butik": "Willys",
+   "rubrik": "KYCKLINGBRÖSTFILÉ",
+   "beskrivning": "LÖNNEBERGA • Sverige • 620g Jämförpris 128:87 kr/kg • Max 3 köp/hushåll",
+   "pris": 79.9,
+   "ordinarie": 89.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "kycklingfilé",
+    "kyckling"
+   ]
+  },
+  {
+   "id": "2IHNjt1eqmRNBcEfW2hjp",
+   "butik": "Willys",
+   "rubrik": "LAXSIDA RÖKT",
+   "beskrivning": "FALKENBERG • Ca 1,2kg Jämförpris 129:00 kr/kg Max 5 förp/hushåll SPARA 20:00 PER KG",
+   "pris": 129,
+   "ordinarie": 149,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "lax"
+   ]
+  },
+  {
+   "id": "uXFd9cLy1hws2yt8dVBtw",
+   "butik": "Willys",
+   "rubrik": "NÖTFÄRS",
+   "beskrivning": "Irland • 800g • 20% • Jämförpris 99:88 kr/kg Max 3 köp/hushåll",
+   "pris": 79.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "nötfärs"
+   ]
+  },
+  {
+   "id": "Fhi5ULjo_C71Jse32J5Wh",
+   "butik": "Willys",
+   "rubrik": "RÄKOR MED SKAL",
+   "beskrivning": "ROYAL GREENLAND • 400g Djupfrysta • 100/140 Jämförpris 99:75 kr/kg TILLFÄLLIGT PARTI!",
+   "pris": 39.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "räkor"
+   ]
+  },
+  {
+   "id": "IdREaOps-cOeGgaSkOJY-",
+   "butik": "Willys",
+   "rubrik": "RÄKOR MED SKAL",
+   "beskrivning": "GARANT • 750g • Djupfrysta 80/100 • Jämförpris 106:53 kr/kg Lägsta 30-dgrspris 89:90 kr",
+   "pris": 79.9,
+   "ordinarie": 89.9,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "räkor"
+   ]
+  },
+  {
+   "id": "PabxwMakvxfhc4FKuX8aV",
+   "butik": "Willys",
+   "rubrik": "RÖKT LAX, GRAVAD LAX",
+   "beskrivning": "FALKENBERG • 300g • Skivad Jämförpris 233:00 kr/kg Max 3 köp/hushåll",
+   "pris": 69.9,
+   "ordinarie": null,
+   "fran": "2026-12-17",
+   "till": "2026-12-25",
+   "kategori": "protein",
+   "sokord": [
+    "lax"
+   ]
+  }
+ ]
+}
