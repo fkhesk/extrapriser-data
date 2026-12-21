@@ -1,13 +1,13 @@
 {
  "meta": {
-  "hamtad": "2026-12-21T08:30:01+01:00",
+  "hamtad": "2026-12-21T09:20:01+01:00",
   "vecka": "2026-W52",
   "status": "ok",
   "sokord_ok": 60,
   "sokord_totalt": 60,
   "sokord_fel": [],
   "sokord_misstankta": [],
-  "antal_erbjudanden": 143,
+  "antal_erbjudanden": 144,
   "butiker": "ICA, Willys, Coop (alla format), inom 10 km från Sandviken"
  },
  "erbjudanden": [
@@ -406,7 +406,7 @@
    ]
   },
   {
-   "id": "ylbujOuRpgeZNVx8lPJWI",
+   "id": "wOtahB5q6VndLYNJ-sM2K",
    "butik": "ICA Maxi Stormarknad",
    "rubrik": "FAST POTATIS I PÅSE",
    "beskrivning": "ICA. Sverige. 2 kg. Klass 1. Jfr pris 7:50/kg.",
@@ -917,7 +917,7 @@
    ]
   },
   {
-   "id": "oKWBs6RrJinFdBizWuccN",
+   "id": "6emQdVCA7Wyc17myqmKKR",
    "butik": "ICA Supermarket",
    "rubrik": "Julmust",
    "beskrivning": "Nygårda. 12x33 cl. Jfr pris 11:99/liter + pant.",
@@ -1095,7 +1095,7 @@
    ]
   },
   {
-   "id": "uR3xUJsFps_NiYwdaResm",
+   "id": "9Duy8K-5stVQyPtlo3_zB",
    "butik": "ICA Supermarket",
    "rubrik": "Vispgrädde",
    "beskrivning": "Arla. 5 dl. Gäller 36-40%. Gäller ej eko. Jfr pris 50:00/liter. Max 1 köp/hushåll.",
@@ -1106,7 +1106,20 @@
    "kategori": "bevakning",
    "sokord": [
     "skånemejerier",
-    "ekologisk",
+    "ekologisk"
+   ]
+  },
+  {
+   "id": "uR3xUJsFps_NiYwdaResm",
+   "butik": "ICA Supermarket",
+   "rubrik": "Vispgrädde",
+   "beskrivning": "Arla. 5 dl. Gäller 36-40%. Gäller ej eko. Jfr pris 50:00/liter. Max 1 köp/hushåll.",
+   "pris": 50,
+   "ordinarie": null,
+   "fran": "2026-12-21",
+   "till": "2026-12-27",
+   "kategori": "bevakning",
+   "sokord": [
     "grädde",
     "vispgrädde"
    ]
@@ -1170,7 +1183,7 @@
    ]
   },
   {
-   "id": "6sJW6dAsqZEu0P_sjug3-",
+   "id": "JK0tnGEs1jxuN8qZyGisZ",
    "butik": "Willys",
    "rubrik": "BAKPULVER",
    "beskrivning": "GARANT • GARANT EKO • 120-225g Olika sorter • Gäller även ekologisk Jämförpris 52:89-99:17 kr/kg Lägsta 30-dgrspris 13:90-14:90 kr",
@@ -1384,10 +1397,10 @@
    ]
   },
   {
-   "id": "njFIY2a6i8F4i7Vox9Cct",
+   "id": "ETABz-bJBLS8vOedCKrh2",
    "butik": "Willys",
    "rubrik": "EKOLOGISKT STRÖBRÖD",
-   "beskrivning": "GARANT EKO • 400g • Jämförpris 42:25 kr/kg Lägsta 30-dgrspris 18:83 kr",
+   "beskrivning": "GARANT EKO • 400g • Jämförpris 42:25 kr/kg • Lägsta 30-dgrspris 18:83 kr",
    "pris": 16.9,
    "ordinarie": null,
    "fran": "2026-12-17",
@@ -1709,7 +1722,7 @@
    ]
   },
   {
-   "id": "Vlc4zoCZ7gLRlPMiKciLh",
+   "id": "DBrRga67paLMcGWQLTtV6",
    "butik": "Willys",
    "rubrik": "TEPÅSAR 20-PACK",
    "beskrivning": "CLIPPER • 20p • Olika sorter Jämförpris 1:23 kr/st Lägsta 30-dgrspris 28:29 kr",
@@ -1765,10 +1778,10 @@
    ]
   },
   {
-   "id": "zG3a15mVHVoo1m2KQZd15",
+   "id": "wFov16IWzl_Ma_nTgmmK_",
    "butik": "Willys",
    "rubrik": "VANILLINSOCKER",
-   "beskrivning": "GARANT • 140g • Gäller ej ekologisk Jämförpris 56:43 kr/kg Lägsta 30-dgrspris 9:50 kr",
+   "beskrivning": "GARANT • 140g • Gäller ej ekologisk • Jämförpris 56:43 kr/kg Lägsta 30-dgrspris 9:50 kr",
    "pris": 7.9,
    "ordinarie": null,
    "fran": "2026-12-17",
@@ -1807,10 +1820,10 @@
    ]
   },
   {
-   "id": "MGlR8x1LT2scDADu890pP",
+   "id": "qRe56jZ8mxHnk8Quz_JDY",
    "butik": "Coop",
    "rubrik": "Blandfärs",
-   "beskrivning": "MAX 2 ST/HUSHÅLL. Sverige/Scan. Kyld. Fetthalt 20%. Nöt/fläsk 50/50. 800 g. Jfr-pris 99:88/kg.",
+   "beskrivning": "Sverige/Scan. Kyld. Fetthalt 20%. Nöt/fläsk 50/50. 800 g. Jfr-pris 99:88/kg.",
    "pris": 79.9,
    "ordinarie": null,
    "fran": "2026-12-21",
@@ -2034,12 +2047,12 @@
    ]
   },
   {
-   "id": "Fhi5ULjo_C71Jse32J5Wh",
+   "id": "IdREaOps-cOeGgaSkOJY-",
    "butik": "Willys",
    "rubrik": "RÄKOR MED SKAL",
-   "beskrivning": "ROYAL GREENLAND • 400g Djupfrysta • 100/140 Jämförpris 99:75 kr/kg TILLFÄLLIGT PARTI!",
-   "pris": 39.9,
-   "ordinarie": null,
+   "beskrivning": "GARANT • 750g • Djupfrysta 80/100 • Jämförpris 106:53 kr/kg Lägsta 30-dgrspris 89:90 kr",
+   "pris": 79.9,
+   "ordinarie": 89.9,
    "fran": "2026-12-17",
    "till": "2026-12-25",
    "kategori": "protein",
@@ -2048,12 +2061,12 @@
    ]
   },
   {
-   "id": "IdREaOps-cOeGgaSkOJY-",
+   "id": "Fhi5ULjo_C71Jse32J5Wh",
    "butik": "Willys",
    "rubrik": "RÄKOR MED SKAL",
-   "beskrivning": "GARANT • 750g • Djupfrysta 80/100 • Jämförpris 106:53 kr/kg Lägsta 30-dgrspris 89:90 kr",
-   "pris": 79.9,
-   "ordinarie": 89.9,
+   "beskrivning": "ROYAL GREENLAND • 400g Djupfrysta • 100/140 Jämförpris 99:75 kr/kg TILLFÄLLIGT PARTI!",
+   "pris": 39.9,
+   "ordinarie": null,
    "fran": "2026-12-17",
    "till": "2026-12-25",
    "kategori": "protein",
