@@ -1,13 +1,13 @@
 {
  "meta": {
-  "hamtad": "2026-12-28T08:30:01+01:00",
+  "hamtad": "2026-12-28T09:20:01+01:00",
   "vecka": "2026-W53",
   "status": "ok",
   "sokord_ok": 60,
   "sokord_totalt": 60,
   "sokord_fel": [],
   "sokord_misstankta": [],
-  "antal_erbjudanden": 149,
+  "antal_erbjudanden": 146,
   "butiker": "ICA, Willys, Coop (alla format), inom 10 km från Sandviken"
  },
  "erbjudanden": [
@@ -517,7 +517,7 @@
    ]
   },
   {
-   "id": "cIKxiLAvZvEqg_SGq-NBb",
+   "id": "xPQ1tcmi35VoghBe6nugL",
    "butik": "ICA Maxi Stormarknad",
    "rubrik": "GRÖNA KÄRNFRIA DRUVOR I ASK",
    "beskrivning": "ICA. Sydafrika/Peru. 500 g. Klass 1. Jfr pris 60:00/kg.",
@@ -904,22 +904,6 @@
    ]
   },
   {
-   "id": "Gn2HPXUGcznpUvipdJoKs",
-   "butik": "ICA Supermarket",
-   "rubrik": "Crème Fraiche",
-   "beskrivning": "Arla, Arla Köket. 2 dl. Naturell. Gäller även eko och laktosfri. Jfr pris 50:00/liter. Max 1 köp/hushåll.",
-   "pris": 20,
-   "ordinarie": null,
-   "fran": "2026-12-28",
-   "till": "2027-01-03",
-   "kategori": "bevakning",
-   "sokord": [
-    "creme fraiche",
-    "ekologisk",
-    "grädde"
-   ]
-  },
-  {
    "id": "uiT9HRwn-TSQV4wbxCaGu",
    "butik": "ICA Supermarket",
    "rubrik": "Crème Fraiche",
@@ -930,7 +914,9 @@
    "till": "2027-01-03",
    "kategori": "bevakning",
    "sokord": [
-    "skånemejerier"
+    "creme fraiche",
+    "skånemejerier",
+    "ekologisk"
    ]
   },
   {
@@ -960,22 +946,6 @@
    "kategori": "bevakning",
    "sokord": [
     "energidryck",
-    "lime"
-   ]
-  },
-  {
-   "id": "HY27tkeQF_a4KtsXY_0Df",
-   "butik": "ICA Supermarket",
-   "rubrik": "Fruktdryck",
-   "beskrivning": "Proviva. 1 liter. Flera olika sorter. Jfr pris 25:00/liter.",
-   "pris": 50,
-   "ordinarie": null,
-   "fran": "2026-12-28",
-   "till": "2027-01-03",
-   "kategori": "bevakning",
-   "sokord": [
-    "äpplen",
-    "apelsiner",
     "lime"
    ]
   },
@@ -1024,7 +994,7 @@
    ]
   },
   {
-   "id": "Yb_V228E-GNJuLdAS3Hqd",
+   "id": "vBxlUTrZ52yid7ySmJp_a",
    "butik": "ICA Supermarket",
    "rubrik": "Juice, Smoothie",
    "beskrivning": "Brämhults. 850 ml. Flera olika sorter. Gäller ej lemonad, blåbär/svarta vinbär, jordgubb/lime, hallon. Jfr pris 41:18/liter + pant.",
@@ -1034,12 +1004,7 @@
    "till": "2027-01-03",
    "kategori": "bevakning",
    "sokord": [
-    "äpplen",
-    "päron",
-    "apelsiner",
-    "lime",
-    "citron",
-    "morötter"
+    "lime"
    ]
   },
   {
@@ -1133,7 +1098,7 @@
    ]
   },
   {
-   "id": "N4m5ZFO_p2nW9GLgDnuiN",
+   "id": "ROkf02ycVD593P5R17rJM",
    "butik": "ICA Supermarket",
    "rubrik": "Majonnäs på tub",
    "beskrivning": "Heinz. 220 ml. Gäller ej Vegansk. Jfr pris 68:18/liter.",
@@ -1189,7 +1154,7 @@
    ]
   },
   {
-   "id": "iCmQi-dMBov7rhMmpaFWd",
+   "id": "QMOdo9fPn1oBHXGl-U1P2",
    "butik": "ICA Supermarket",
    "rubrik": "Potatisgratäng, rotfruktsgratäng",
    "beskrivning": "Peka. 700-800 g. Flera olika sorter. Jfr pris 28:12-32:14/kg. Max 1 köp/hushåll.",
@@ -1556,12 +1521,12 @@
    ]
   },
   {
-   "id": "cs-GgE9fF0iHvCBuNkgQ8",
+   "id": "m0RX6ucBhnJxOarWsdxG8",
    "butik": "Willys",
    "rubrik": "GYROS",
    "beskrivning": "GARANT • Sverige • 400g • Örter & citron • Jämförpris 1 för 107:25 kr/kg, Jämförpris 3 för 82:50 kr/kg • Max 3 köp/hushåll Lägsta 30-dgrspris 49:90 kr",
-   "pris": 42.9,
-   "ordinarie": 49.9,
+   "pris": 99,
+   "ordinarie": null,
    "fran": "2026-12-26",
    "till": "2027-01-03",
    "kategori": "bevakning",
@@ -1570,12 +1535,12 @@
    ]
   },
   {
-   "id": "m0RX6ucBhnJxOarWsdxG8",
+   "id": "cs-GgE9fF0iHvCBuNkgQ8",
    "butik": "Willys",
    "rubrik": "GYROS",
    "beskrivning": "GARANT • Sverige • 400g • Örter & citron • Jämförpris 1 för 107:25 kr/kg, Jämförpris 3 för 82:50 kr/kg • Max 3 köp/hushåll Lägsta 30-dgrspris 49:90 kr",
-   "pris": 99,
-   "ordinarie": null,
+   "pris": 42.9,
+   "ordinarie": 49.9,
    "fran": "2026-12-26",
    "till": "2027-01-03",
    "kategori": "bevakning",
@@ -1997,7 +1962,7 @@
    ]
   },
   {
-   "id": "h9p23p7_UYttzZauYJ16_",
+   "id": "6tqbJUXZUQfMfNy2Xr5jx",
    "butik": "ICA Maxi Stormarknad",
    "rubrik": "FRYST KRYDDAD KYCKLING",
    "beskrivning": "Guldfågeln. Ursprung Sverige. 480-760 g. Flera olika sorter. Jfr pris 91:45-144:79/kg. Max 1 köp/hushåll.",
@@ -2025,7 +1990,7 @@
    ]
   },
   {
-   "id": "NLBBKaqVj18GoMikMcPYY",
+   "id": "XIrOWkM4UDEHeht65n7D-",
    "butik": "ICA Maxi Stormarknad",
    "rubrik": "FRYSTA RÄKOR MED SKAL 90/120",
    "beskrivning": "Royal Greenland. 400 g. Jfr pris 98:75/kg.",
@@ -2050,20 +2015,6 @@
    "kategori": "protein",
    "sokord": [
     "fläskfilé"
-   ]
-  },
-  {
-   "id": "zG9MDF8Ox5JrOSNTOtJW_",
-   "butik": "ICA Supermarket",
-   "rubrik": "Fryst torskryggfilé",
-   "beskrivning": "Findus. 420 g. Jfr pris 273:81/kg. Max 1 köp/hushåll.",
-   "pris": 230,
-   "ordinarie": null,
-   "fran": "2026-12-28",
-   "till": "2027-01-03",
-   "kategori": "protein",
-   "sokord": [
-    "torsk"
    ]
   },
   {
